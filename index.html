@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Friends Giveaway — Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="giveaway-card">
+    <header class="stats">
+      <div class="stat"><strong id="entryCount">0</strong><span>Your Entries</span></div>
+      <div class="stat"><strong>34</strong><span>Days Left</span></div>
+    </header>
+    <div class="progress-track"><span></span><span></span></div>
+
+    <section class="content">
+      <div class="photo-collage">
+        <div class="collage-item collage-main">
+          <img src="assets/image1.png" alt="Friends group photo on a staircase">
+        </div>
+        <div class="collage-item">
+          <img src="assets/1000362570.jpg" alt="Friends group photo outdoors">
+        </div>
+        <div class="collage-item">
+          <img src="assets/1000362569.jpg" alt="Friends group selfie">
+        </div>
+      </div>
+
+      <h1>The Friends Giveaway</h1>
+      <p class="intro">A special giveaway for friends! Explore the entry options below.
+        This is a front-end demonstration, not a real prize promotion.</p>
+
+      <ul class="prize-list">
+        <li>5× Premium Smartphone (512GB)</li>
+        <li>10× Pro Smartphone (256GB)</li>
+        <li>10× Android Smartphone (512GB)</li>
+        <li>15× Nothing Phone (128GB)</li>
+      </ul>
+
+      <div class="rules">
+        <p><strong>Rules:</strong><br>Use the buttons below to test the sample entry counter.
+          Each option can be added once in this browser session.</p>
+        <p class="date-note">Demo closing date: 31 December</p>
+        <p>This sample website is unofficial and is not affiliated with any social platform or brand.</p>
+        <p class="good-luck">Good luck!</p>
+      </div>
+
+      <div class="login-row">
+        <span>Demo sign-in options:</span>
+        <button class="login-icon mail" type="button" aria-label="Email demo">✉</button>
+        <button class="login-icon google" type="button" aria-label="Google demo">G</button>
+        <button class="login-icon apple" type="button" aria-label="Apple demo">●</button>
+        <button class="login-icon x-icon" type="button" aria-label="X demo">𝕏</button>
+      </div>
+      <p class="notice" id="notice" aria-live="polite">Demo only — sign-in is disabled.</p>
+
+      <div class="ways-heading">6 Ways to Enter</div>
+      <div class="entry-list">
+        <div class="entry-item"><span class="social-badge instagram">◎</span><span class="entry-label">Follow the creator on Instagram</span><button class="add-entry" data-entry="Instagram follow" type="button">+1</button></div>
+        <div class="entry-item"><span class="social-badge instagram light">◎</span><span class="entry-label">Like the giveaway post on Instagram</span><button class="add-entry" data-entry="Instagram like" type="button">+1</button></div>
+        <div class="entry-item"><span class="social-badge x-badge">𝕏</span><span class="entry-label">Follow the creator on X</span><button class="add-entry" data-entry="X follow" type="button">+1</button></div>
+        <div class="entry-item"><span class="social-badge youtube">▶</span><span class="entry-label">Subscribe on YouTube</span><button class="add-entry" data-entry="YouTube subscribe" type="button">+1</button></div>
+        <div class="entry-item"><span class="social-badge tiktok">♪</span><span class="entry-label">Follow on TikTok</span><button class="add-entry" data-entry="TikTok follow" type="button">+1</button></div>
+        <div class="entry-item"><span class="social-badge share">↗</span><span class="entry-label">Share this demo page</span><button class="add-entry" data-entry="Share demo" type="button">+1</button></div>
+      </div>
+      <footer>Unofficial front-end demo · No personal information is collected</footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
